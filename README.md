@@ -1,23 +1,61 @@
-<h1 align="center">Hi 👋, I'm Aashish Kumar Anu</h1>
-<h3 align="center">B.Tech CSE Student | Software Development | Data Structures & Algorithms</h3>
+<div align="center">
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:0F172A,50:2563EB,100:6366F1&amp;height=210&amp;section=header&amp;text=Aashish%20Kumar%20Anu&amp;fontSize=38&amp;fontColor=FFFFFF&amp;fontAlignY=38&amp;desc=B.Tech%20CSE%20%7C%20Software%20Development&amp;descSize=16&amp;descAlignY=60" alt="Aashish Kumar Anu — B.Tech CSE, Software Development" />
 
-- 🔭 I’m currently working on **Improving my programming and problem-solving skills**
+  <a href="https://www.linkedin.com/in/aashishkranu/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&amp;logo=linkedin&amp;logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://leetcode.com/u/aashishkranu/"><img src="https://img.shields.io/badge/LeetCode-282828?style=for-the-badge&amp;logo=leetcode&amp;logoColor=FFA116" alt="LeetCode" /></a>
+  <a href="https://www.hackerrank.com/aashishkranu"><img src="https://img.shields.io/badge/HackerRank-167D45?style=for-the-badge&amp;logo=hackerrank&amp;logoColor=white" alt="HackerRank" /></a>
+</div>
 
-- 🌱 I’m currently learning **C++, Python, Data Structures and Algorithms**
+## About me
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://linkedin.com/in/aashishkranu" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="aashishkranu" height="30" width="40" /></a>
-<a href="https://www.hackerrank.com/aashishkranu" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/hackerrank.svg" alt="aashishkranu" height="30" width="40" /></a>
-<a href="https://www.leetcode.com/aashishkranu" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/leet-code.svg" alt="aashishkranu" height="30" width="40" /></a>
-</p>
+I'm a Computer Science and Engineering student at **CGC Landran**, interested in software development and building practical digital products.
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://www.cprogramming.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="c" width="40" height="40"/> </a> <a href="https://www.w3schools.com/cpp/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="cplusplus" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> </p>
+- Strengthening my programming fundamentals in C++ and Python.
+- Developing my problem-solving skills through Data Structures and Algorithms.
+- Exploring software development through personal projects and hands-on learning.
 
-## Projects
+## Featured projects
 
-| Project | Description | Link |
-|---|---|---|
-| MyGradePilot | Android app for GPA calculation, attendance tracking and academic planning. | [Google Play](https://play.google.com/store/apps/details?id=com.mygradepilot.app) |
-| GPA Calculator AI | Web-based SGPA and CGPA calculator with grade prediction and conversion tools. | [Website](https://gpacalculatorai.com) |
+### MyGradePilot
+
+An Android application designed to help students manage academic performance, attendance and academic planning.
+
+**Highlights:** SGPA & CGPA calculation · Attendance tracking · Academic planning
+
+**Built with:** Flutter · Dart · Hive
+
+<a href="https://play.google.com/store/apps/details?id=com.mygradepilot.app"><img src="https://img.shields.io/badge/Google_Play-167D45?style=for-the-badge&amp;logo=googleplay&amp;logoColor=white" alt="View MyGradePilot on Google Play" /></a>
+
+---
+
+### GPA Calculator AI
+
+A web-based academic calculator that helps students calculate grades and explore different academic outcomes.
+
+**Highlights:** SGPA & CGPA calculation · Grade prediction · Grade conversion tools
+
+**Built with:** Astro · TypeScript · Tailwind CSS
+
+<a href="https://gpacalculatorai.com"><img src="https://img.shields.io/badge/Visit_Website-2563EB?style=for-the-badge&amp;logo=googlechrome&amp;logoColor=white" alt="Visit GPA Calculator AI" /></a>
+
+## Languages & tools
+
+**Programming languages**
+
+<img src="https://skillicons.dev/icons?i=c,cpp,python,js" alt="C, C++, Python, JavaScript" />
+
+**Web fundamentals & version control**
+
+<img src="https://skillicons.dev/icons?i=html,css,git,github" alt="HTML, CSS, Git, GitHub" />
+
+## Current learning focus
+
+| Area | Focus |
+| :--- | :--- |
+| Programming | C++ and Python fundamentals |
+| Problem solving | Data Structures and Algorithms |
+| Software development | Practical projects and clean code |
+
+<div align="center">
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:0F172A,50:2563EB,100:6366F1&amp;height=100&amp;section=footer" alt="" />
+</div>
